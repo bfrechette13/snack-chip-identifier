@@ -8,8 +8,8 @@
 const APP = {
 
   // ---------- About your app ----------
-  title: "CHANGE_ME: your app's name",
-  purpose: "CHANGE_ME: one sentence. Who is it for, and what does it help them decide?",
+  title: "Snack Chip Identifier",
+  purpose: "For classifying a captured snack chip as Doritos, Lays, or SunChips",
 
   // ---------- Test mode ----------
   // true  = while you test (Project 3 Part 3). Your features are hidden, and
@@ -46,10 +46,11 @@ const APP = {
 
   // A message for each class. Use your own class names, exactly as in classes.json.
   messages: {
-    on: false,
+    on: true,
     text: {
-      "CHANGE_ME class name": "CHANGE_ME: what the user should do",
-      "CHANGE_ME other class": "CHANGE_ME: what the user should do",
+      "doritos: "This is a Dorito chip • For the bold!",
+      "lays": "You found a Lays chip • Betcha cant eat just one!",
+      "sunchips": "You found a SunChip • Sunbelievably Good!" 
     },
   },
 
