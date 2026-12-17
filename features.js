@@ -50,7 +50,7 @@ const APP = {
     text: {
       "doritos": "You found a Dorito chip • For the bold!",
       "lays": "You found a Lays chip • Betcha can't have just one!",
-      "sunchips": "You found a Sunchip • Sunbelievably good!
+      "sunchips": "You found a Sunchip • Sunbelievably good!",
     },
   },
 
